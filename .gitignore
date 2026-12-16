@@ -8,3 +8,7 @@
 # Editor/debug leftovers
 debug.log
 *.tmp.*
+
+# Video files (hosted on Vimeo, too big for GitHub)
+*.mov
+*.mp4
